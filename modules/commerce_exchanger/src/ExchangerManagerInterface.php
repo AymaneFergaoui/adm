@@ -5,7 +5,8 @@ namespace Drupal\commerce_exchanger;
 /**
  * Interface ExchangerManagerInterface.
  */
-interface ExchangerManagerInterface {
+interface ExchangerManagerInterface
+{
 
   /**
    * Gets latest exchange rates.
@@ -18,3 +19,4 @@ interface ExchangerManagerInterface {
   public function setLatest(string $exchanger_id, array $rates): void;
 
 }
+
