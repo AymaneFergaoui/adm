@@ -45,6 +45,14 @@ class ContentLength implements HttpKernelInterface {
       return $response;
     }
 
+    // Do not set uncompressed Content-Length when client accepts compression
+    // (e.g. gzip on Apache/OVH proxy), which causes Chrome
+    // net::ERR_HTTP2_PROTOCOL_ERROR and blocks DOMContentLoaded / Drupal.states.
+    if ($request->headers->has('Accept-Encoding')) {
+      $response->headers->remove('Content-Length');
+      return $response;
+    }
+
     $response->headers->set('Content-Length', strlen($content), TRUE);
     return $response;
   }
