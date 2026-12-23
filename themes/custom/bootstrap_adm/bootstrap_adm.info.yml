@@ -8,6 +8,11 @@ libraries:
   - bootstrap_adm/bootstrap_cdn
   - bootstrap_adm/global-styling
 
+ckeditor_stylesheets:
+  - css/ckeditor.css
+ckeditor5-stylesheets:
+  - css/ckeditor.css
+
 regions:
   header: Header
   header_form: "Header Form"

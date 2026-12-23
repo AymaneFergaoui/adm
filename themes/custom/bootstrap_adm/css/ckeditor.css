@@ -1,0 +1,16 @@
+/**
+ * @file
+ * Custom editor color styles for CKEditor (Styles dropdown & editing area).
+ */
+
+.primary-color {
+  color: #5096FF !important;
+}
+
+.secondary-color {
+  color: #FF6455 !important;
+}
+
+.grey-color {
+  color: #666666 !important;
+}

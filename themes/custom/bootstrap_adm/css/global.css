@@ -168,15 +168,15 @@ a:hover {
 
 
 .primary-color {
-	color: #5096FF;
+	color: #5096FF !important;
 }
 
 .secondary-color {
-	color: #FF6455;
+	color: #FF6455 !important;
 }
 
 .grey-color {
-	color: #666666;
+	color: #666666 !important;
 }
 
 

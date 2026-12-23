@@ -23,3 +23,15 @@ dl {
    * (CKEditor issues #6249,#8049) */
   padding: 0 40px;
 }
+
+.primary-color {
+  color: #5096FF !important;
+}
+
+.secondary-color {
+  color: #FF6455 !important;
+}
+
+.grey-color {
+  color: #666666 !important;
+}
